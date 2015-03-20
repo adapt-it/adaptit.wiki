@@ -1,7 +1,5 @@
 # ![Adapt It](https://github.com/adapt-it/adaptit/blob/master/res/48x48/adaptit.png) Adapt It wiki 
 
-***
-
 ## Need some help?
 
 - Get set up with the [Adapt It Quick Start help](http://www.adapt-it.org/Adapt_It_Quick_Start.htm)
