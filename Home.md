@@ -1,5 +1,3 @@
-Welcome to the Adapt It wiki! 
-
 # Using Adapt It
 
 These links are for those who are using Adapt It for translation.
@@ -8,8 +6,8 @@ These links are for those who are using Adapt It for translation.
 
 Adapt It now has a Quick Start html help file and a Help for Administrators help html file that are accessible from the program's Help and Administrator menus. These help files are also available online from the Adapt It web site.
 
-- See the "Adapt It Quick Start (HTML Help)" at: http://www.adapt-it.org/Adapt_It_Quick_Start.htm
-- See the "Help for Administrators (HTML Help)" at: http://www.adapt-it.org/Help_for_Administrators.htm
+- Adapt It Quick Start help: http://www.adapt-it.org/Adapt_It_Quick_Start.htm
+- Help for Administrators: http://www.adapt-it.org/Help_for_Administrators.htm
 
 ***
 
