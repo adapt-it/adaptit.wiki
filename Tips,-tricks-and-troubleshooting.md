@@ -6,3 +6,4 @@
 More helpful tips and tricks can be found on our user website at [adapt-it.org](http://adapt-it.org/category/tips-and-tricks/)
 
 ### Troubleshooting
+- [Managing corrupted settings files](https://github.com/adapt-it/adaptit/wiki/Corrupted-settings-files)
