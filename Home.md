@@ -13,3 +13,10 @@
 
 - [Localize the Adapt It User Interface](https://github.com/eb1/adaptit/wiki/Localizing-the-Adapt-It-User-Interface)
 - Test Adapt It and file a bug report [Issues](https://github.com/adapt-it/adaptit/issues) page
+- Submit a feature request, also on the [Issues](https://github.com/adapt-it/adaptit/issues) page. Please
+provide as much info as possible -- your use case scenario, etc.
+- Help with the Adapt It documentation or code. Please ping us first so we can coordinate efforts and help you get set up!
+
+### License
+
+By contributing your code or documentation, you agree to license your contribution under the terms of the [License](https://github.com/adapt-it/adaptit/blob/master/license/LICENSING.txt).
